@@ -1,4 +1,4 @@
-<p align="center"><img src="banner.svg" alt="J.A.R.V.I.S." width="100%"></p>
+<p align="center"><img src="jarvis-hud.svg" alt="J.A.R.V.I.S." width="100%"></p>
 
 # J.A.R.V.I.S. — the apps
 

@@ -18,18 +18,37 @@ The Mac programs are for Macs with Apple silicon (M1 or newer). The Windows prog
 
 You need a Gemini API key, free from [aistudio.google.com](https://aistudio.google.com/apikey).
 
-- **Mac:** unzip `JARVIS-Server-macOS.zip`, then right-click **JARVIS Server** → **Open** → **Open** (only the first time; later a
-  double-click). **Windows:** double-click `JARVIS-Server.exe`; if SmartScreen warns, **More info → Run anyway**.
+- **Mac:** unzip `JARVIS-Server-macOS.zip` and double-click **JARVIS Server**. The first time, macOS blocks it: see
+  [Opening on a Mac](#opening-on-a-mac). **Windows:** double-click `JARVIS-Server.exe`; if SmartScreen warns, **More info → Run anyway**.
 - The first start asks for your Gemini key. It is kept on your computer only, readable by you alone, with JARVIS's memory
   (Mac `~/Library/Application Support/JARVIS Server`, Windows `%APPDATA%\JARVIS Server`).
 - The window shows the **server address** and a **pairing code**. Press **Enter** for another code; each code works once, for 5 minutes.
   Keep the window open: closing it stops the server.
 - Anyone on the same Wi-Fi can reach the server (a device still needs a pairing code). Use it only in a home network you trust.
 
+## Opening on a Mac
+
+The Mac programs are not signed by Apple (that needs a paid Apple Developer account), so the first time macOS says it
+**cannot open** them or **cannot check them for malicious software**. Once per program:
+
+1. Open the program and click **Done** (or **OK**) in the warning.
+2. Open **System Settings → Privacy & Security** and scroll down to **Security**.
+3. Next to *"JARVIS Laptop" was blocked…* (or *JARVIS Server*), click **Open Anyway**, enter your Mac password, then **Open Anyway** again.
+
+From then on it opens normally. (On macOS 14 and older, right-click the program → **Open** → **Open** also works.)
+
+If macOS says the program **is damaged**, the download was marked as unsafe. In Terminal, run for the app:
+
+```
+xattr -dr com.apple.quarantine "/Applications/JARVIS Laptop.app"
+```
+
+or for the server, in the folder where you unzipped it: `xattr -d com.apple.quarantine "JARVIS Server"`.
+
 ## 2. The laptop app
 
-- **Mac:** open the `.dmg` and drag **JARVIS Laptop** onto **Applications**. Open it with right-click → **Open** the first time, and
-  allow Screen Recording, Accessibility and Microphone for **JARVIS Laptop** when macOS asks.
+- **Mac:** open the `.dmg` and drag **JARVIS Laptop** onto **Applications**, then open it from Applications. The first time, macOS
+  blocks it: see [Opening on a Mac](#opening-on-a-mac). Then allow Screen Recording, Accessibility and Microphone for **JARVIS Laptop** when macOS asks.
 - **Windows:** run `JARVIS-Laptop-Setup.exe` (no administrator needed; remove it in Settings → Apps).
 - Click the orb → **⛶** → under **Server** check the address (on the server's computer `ws://127.0.0.1:8000`) → paste the pairing
   code → **Pair**.

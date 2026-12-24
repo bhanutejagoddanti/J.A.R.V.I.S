@@ -60,6 +60,8 @@ or for the server, in the folder where you unzipped it: `xattr -d com.apple.quar
 - Open `JARVIS-Phone.apk` on the phone and allow installing from this source. If **Play Protect** warns: **More details → Install anyway**.
 - In the app, type the server address the server window shows for Wi-Fi (for example `ws://192.168.0.5:8000`), then a pairing code.
 - The phone and the server's computer must be on the same Wi-Fi.
+- **To close it, swipe JARVIS away in the recent apps.** The conversation, the orb, the notification and the microphone all end.
+  Back and Home only leave the window; JARVIS goes on.
 
 ## Safety
 

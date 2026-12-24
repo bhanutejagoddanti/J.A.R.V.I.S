@@ -53,7 +53,9 @@ Talk to it by clicking the orb, or say **"Hey Jarvis"** if you turned that on in
 
 ### Stop
 
-The app has no Dock icon, so it is stopped like this:
+Click the orb → **⛶** → **⏻ Quit JARVIS** (at the top). It stops what it is doing, turns off the microphone and closes.
+
+If the app does not react:
 
 - **Activity Monitor:** open it (Cmd+Space, "Activity Monitor"), type **JARVIS** in the search field, select **JARVIS Laptop**,
   click **✕** at the top, then **Quit**.

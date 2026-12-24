@@ -7,19 +7,19 @@ Mac and Windows and the **phone app** for Android.
 
 | | Mac | Windows | Android |
 |---|---|---|---|
-| **Server** (start it first) | [mac/JARVIS-Server-macOS.zip](mac/JARVIS-Server-macOS.zip) | [windows/](windows/) `JARVIS Server.exe` | — |
-| **Laptop app** | [mac/JARVIS-Laptop-macOS.dmg](mac/JARVIS-Laptop-macOS.dmg) | [windows/](windows/) `JARVIS-Laptop-Setup.exe` | — |
+| **Server** (start it first) | [mac/JARVIS-Server-macOS.zip](mac/JARVIS-Server-macOS.zip) | [windows/JARVIS-Server.exe](windows/JARVIS-Server.exe) | — |
+| **Laptop app** | [mac/JARVIS-Laptop-macOS.dmg](mac/JARVIS-Laptop-macOS.dmg) | [windows/JARVIS-Laptop-Setup.exe](windows/JARVIS-Laptop-Setup.exe) | — |
 | **Phone app** | — | — | [android/JARVIS-Phone.apk](android/JARVIS-Phone.apk) |
 
 To download a file: open it here, then **Download raw file** (↓).
-The Mac programs are for Macs with Apple silicon (M1 or newer). The phone app needs Android 8 or newer on a 64-bit phone.
+The Mac programs are for Macs with Apple silicon (M1 or newer). The Windows programs are for 64-bit Windows 10 or 11. The phone app needs Android 8 or newer on a 64-bit phone.
 
 ## 1. Start the server
 
 You need a Gemini API key, free from [aistudio.google.com](https://aistudio.google.com/apikey).
 
 - **Mac:** unzip `JARVIS-Server-macOS.zip`, then right-click **JARVIS Server** → **Open** → **Open** (only the first time; later a
-  double-click). **Windows:** double-click `JARVIS Server.exe`; if SmartScreen warns, **More info → Run anyway**.
+  double-click). **Windows:** double-click `JARVIS-Server.exe`; if SmartScreen warns, **More info → Run anyway**.
 - The first start asks for your Gemini key. It is kept on your computer only, readable by you alone, with JARVIS's memory
   (Mac `~/Library/Application Support/JARVIS Server`, Windows `%APPDATA%\JARVIS Server`).
 - The window shows the **server address** and a **pairing code**. Press **Enter** for another code; each code works once, for 5 minutes.

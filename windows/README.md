@@ -52,15 +52,24 @@ Your key, devices and memory stay in `%APPDATA%\JARVIS Server` for the next star
 
 Talk to it by clicking the orb, or say **"Hey Jarvis"** if you turned that on in the panel.
 
+### Quick commands
+
+With **Allow control** on (⛶ panel), type these in the bar. They run at once, without AI: `open Notes`, `new tab`, `copy`,
+`scroll down`, `keep scrolling`, `search YouTube for jazz`, `google weather`, `type hello`. Everything else goes to JARVIS's AI.
+
+JARVIS stops a step when you say "stop" or lock the screen.
+
 ### Stop
 
-The app has no taskbar button, so it is stopped like this:
+Click the orb → **⛶** → **⏻ Quit JARVIS** (at the top). It stops what it is doing, turns off the microphone and closes.
+
+If the app does not react:
 
 - **Task Manager:** press **Ctrl+Shift+Esc**, find **JARVIS Laptop** under Processes (type JARVIS in the search box at the top),
   select it and click **End task**.
 - **Or Command Prompt / PowerShell:**
   ```
-  taskkill /IM "JARVIS Laptop.exe"
+  taskkill /F /IM "JARVIS Laptop.exe"
   ```
 
 To stop only what JARVIS is doing right now, without quitting the app, press the emergency stop **Ctrl+Alt+J** (the panel shows it under

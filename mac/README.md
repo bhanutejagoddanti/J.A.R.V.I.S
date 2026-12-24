@@ -51,6 +51,13 @@ Your key, devices and memory stay in `~/Library/Application Support/JARVIS Serve
 
 Talk to it by clicking the orb, or say **"Hey Jarvis"** if you turned that on in the panel.
 
+### Quick commands
+
+With **Allow control** on (⛶ panel), type these in the bar. They run at once, without AI: `open Notes`, `new tab`, `copy`,
+`scroll down`, `keep scrolling`, `search YouTube for jazz`, `google weather`, `type hello`, `click Save`. Everything else goes to JARVIS's AI.
+
+JARVIS stops a step when you say "stop", click, press a key or lock the screen (⛶ → **Stop when I click or type**).
+
 ### Stop
 
 Click the orb → **⛶** → **⏻ Quit JARVIS** (at the top). It stops what it is doing, turns off the microphone and closes.

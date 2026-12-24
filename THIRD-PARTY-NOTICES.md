@@ -20,6 +20,35 @@ source code is available from [qt.io](https://download.qt.io/official_releases/Q
 [PyPI](https://pypi.org/project/PySide6-Essentials/). Section 2c of the licence does not restrict anything
 this licence allows.
 
+## Ideas and code from OsmoDive, Freefall and OpenSky: MIT
+
+The laptop app's instant commands, risk words in other languages, terminal-command check, slow scrolling, click by name and
+stop-when-you-click are rewritten from [OsmoDive](https://github.com/shreyvaughn/osmodive), which builds in part on
+[Freefall](https://github.com/walidboulanouar/freefall) and [OpenSky](https://github.com/saadkamal/opensky).
+JARVIS is not made or approved by those projects.
+
+Copyright (c) 2026 Shrey Vaughn
+Copyright (c) 2026 Freefall contributors
+Copyright (c) 2026 Saad Kamal and Opensky contributors
+
+> Permission is hereby granted, free of charge, to any person obtaining a copy
+> of this software and associated documentation files (the "Software"), to deal
+> in the Software without restriction, including without limitation the rights
+> to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+> copies of the Software, and to permit persons to whom the Software is
+> furnished to do so, subject to the following conditions:
+>
+> The above copyright notice and this permission notice shall be included in all
+> copies or substantial portions of the Software.
+>
+> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+> IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+> FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+> AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+> LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+> OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+> SOFTWARE.
+
 ## Other components
 
 | Component | Used in | Licence |

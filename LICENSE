@@ -1,0 +1,33 @@
+J.A.R.V.I.S. Apps Licence
+Copyright (c) 2026 Bhanu Teja Goddanti. All rights reserved.
+
+This licence covers the programs in this repository: JARVIS Server, JARVIS Laptop and the JARVIS phone
+app, for macOS, Windows and Android (the "Software"). It does not cover the third-party components inside
+them, which keep their own licences (see THIRD-PARTY-NOTICES.md).
+
+1. You may download, install and use the Software free of charge for personal, non-commercial purposes,
+   on as many of your own devices as you like.
+
+2. Without written permission from the copyright holder you may not:
+   a. sell, rent, lease or sublicense the Software, or use it to provide a paid service;
+   b. publish or distribute copies of the Software anywhere else (link to this repository instead);
+   c. modify, decompile, disassemble or reverse engineer the Software, except where the licence of a
+      third-party component or the law allows it;
+   d. remove or change this licence, copyright notices or the third-party notices;
+   e. use the names "J.A.R.V.I.S." or "JARVIS", or this project's logos, to suggest that a product of
+      yours comes from or is endorsed by this project.
+
+3. You are responsible for how you use the Software. It can see your screen, hear your microphone and
+   control your mouse, keyboard and phone when you allow it. Keep your own Gemini API key private, use the
+   Software only on devices and networks you trust, and follow the terms of Google's Gemini API and the
+   laws that apply to you.
+
+4. NO WARRANTY. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+
+5. NO LIABILITY. TO THE FULLEST EXTENT THE LAW ALLOWS, THE COPYRIGHT HOLDER IS NOT LIABLE FOR ANY CLAIM,
+   DAMAGE, DATA LOSS, COST OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE, INCLUDING ACTIONS THE
+   SOFTWARE TAKES ON YOUR DEVICES AND CHARGES FROM THIRD-PARTY SERVICES SUCH AS THE GEMINI API.
+
+6. This licence ends automatically if you break it; you must then delete your copies. The copyright
+   holder may publish a new version of this licence for later releases.

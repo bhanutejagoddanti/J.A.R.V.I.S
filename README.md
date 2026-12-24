@@ -46,7 +46,8 @@ JARVIS asks before paying, sending messages, deleting, entering passwords or cha
 time. Pictures of your screen stay in memory unless you choose to keep them. None of the programs is signed by Apple, Microsoft or
 Google, so each system warns once.
 
-## Licences
+## Licence
 
-The "Hey Jarvis" wake word uses models from [openWakeWord](https://github.com/dscripka/openWakeWord) (CC BY-NC-SA 4.0): for
-non-commercial use only.
+Free for personal, non-commercial use. No selling, re-uploading or modifying, and no warranty: see [LICENSE](LICENSE).
+The apps contain open-source parts with their own licences, listed in [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). The "Hey Jarvis"
+wake word models ([openWakeWord](https://github.com/dscripka/openWakeWord), CC BY-NC-SA 4.0) are for non-commercial use only.

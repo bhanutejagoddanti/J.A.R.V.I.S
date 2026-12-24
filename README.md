@@ -11,6 +11,8 @@ Mac and Windows and the **phone app** for Android.
 | **Laptop app** | [mac/JARVIS-Laptop-macOS.dmg](mac/JARVIS-Laptop-macOS.dmg) | [windows/JARVIS-Laptop-Setup.exe](windows/JARVIS-Laptop-Setup.exe) | — |
 | **Phone app** | — | — | [android/JARVIS-Phone.apk](android/JARVIS-Phone.apk) |
 
+**Step by step, with how to stop each program:** [Mac](mac/README.md) · [Windows](windows/README.md).
+
 To download a file: open it here, then **Download raw file** (↓).
 The Mac programs are for Macs with Apple silicon (M1 or newer). The Windows programs are for 64-bit Windows 10 or 11. The phone app needs Android 8 or newer on a 64-bit phone.
 
